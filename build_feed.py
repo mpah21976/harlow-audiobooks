@@ -11,6 +11,9 @@ def dur(path):
         out = subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",path],capture_output=True,text=True).stdout
         s = int(float(out)); return f"{s//3600}:{s%3600//60:02d}:{s%60:02d}"
     except Exception: return ""
+def ver(path):
+    import hashlib
+    return hashlib.sha1(open(path,'rb').read()).hexdigest()[:8]
 start = datetime.datetime(2020, 1, 1, 12, tzinfo=datetime.timezone.utc)   # fixed, so the order is always book, then chapter
 items = []
 for d in sorted(glob.glob("audio/book*")):
@@ -22,7 +25,7 @@ for d in sorted(glob.glob("audio/book*")):
         items.append(f"""  <item>
     <title>{html.escape(f"{t}, Chapter {c}: {chs[c].strip()}")}</title>
     <description>{html.escape(f"Book {n} of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.")}</description>
-    <enclosure url="{BASE}{f}" length="{os.path.getsize(f)}" type="audio/mpeg"/>
+    <enclosure url="{BASE}{f}?v={ver(f)}" length="{os.path.getsize(f)}" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b{n:02d}-c{int(c):02d}</guid>
     <pubDate>{email.utils.format_datetime(when)}</pubDate>
     <itunes:season>{n}</itunes:season>
