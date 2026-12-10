@@ -1,12 +1,14 @@
 """Builds feed.xml (one podcast feed for the whole Harlow Home Care Mysteries series) from audio/bookNN/.
 
-Since 2026-12-01 the chapter MP3s live on GitHub Releases (one release per book, tag bookNN), not in the repository,
-so the repository stops growing every time a book is fixed. audio/bookNN/ keeps only cover.jpg, chapters.tsv,
+Since 2026-12-10 the chapter MP3s live on Cloudflare R2 (bucket harlow-audiobooks, public r2.dev address), not GitHub
+Releases: Releases hand out expiring download links labelled as generic downloads, and podcast apps stopped after each
+chapter instead of playing the next. (2026-12-01 to 12-10 they were on Releases; before that in the repository.) audio/bookNN/ keeps only cover.jpg, chapters.tsv,
 title.txt and files.tsv (chapter, bytes, seconds, sha1 of each MP3). To add or update a book: copy_book.py on the
-Mac (AngelStudio/feed-copies) makes the MP3s; publish_book.py uploads them, writes files.tsv and runs this."""
+Mac (AngelStudio/feed-copies) makes the MP3s; "Publish podcast.command" there uploads them to R2 and writes each
+bookNN/files.tsv; copy those files.tsv here (publish_book.py does it) and run this."""
 import os, glob, datetime, email.utils, html
 BASE = "https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/"
-AUDIO = "https://github.com/mpah21976/harlow-audiobooks/releases/download/"   # + bookNN/chNN.mp3
+AUDIO = "https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/"   # Cloudflare R2; + bookNN/chNN.mp3
 TITLES = {1: "Missed Visit", 2: "Change in Condition", 3: "Advance Directive", 4: "Responsible Party", 5: "Homebound",
           6: "Next of Kin", 7: "Incident Report", 8: "Family History", 9: "No Call, No Show", 10: "Safety Plan",
           11: "Readmission", 12: "Emergency Contact", 13: "Living Arrangements", 14: "Self-Administered", 15: "Late Entry", 16: "Contingency Plan"}
