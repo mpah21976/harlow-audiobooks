@@ -5810,14 +5810,14 @@
   <item>
     <title>Expired, Chapter 3: Date of Death</title>
     <description>Book 17 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book17/ch03.mp3?v=bdb565f1" length="7917986" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book17/ch03.mp3?v=705bdf2c" length="7936168" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b17-c03</guid>
     <pubDate>Sun, 14 Nov 2021 12:00:00 +0000</pubDate>
     <itunes:season>17</itunes:season>
     <itunes:episode>3</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book17/cover.jpg"/>
-    <itunes:duration>0:16:29</itunes:duration>
+    <itunes:duration>0:16:31</itunes:duration>
   </item>
   <item>
     <title>Expired, Chapter 4: Notification</title>
@@ -6134,14 +6134,14 @@
   <item>
     <title>Expired, Chapter 30: Expired</title>
     <description>Book 17 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book17/ch30.mp3?v=bdce8024" length="7448405" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book17/ch30.mp3?v=35bfea21" length="7464079" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b17-c30</guid>
     <pubDate>Sat, 11 Dec 2021 12:00:00 +0000</pubDate>
     <itunes:season>17</itunes:season>
     <itunes:episode>30</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book17/cover.jpg"/>
-    <itunes:duration>0:15:30</itunes:duration>
+    <itunes:duration>0:15:32</itunes:duration>
   </item>
 </channel>
 </rss>
