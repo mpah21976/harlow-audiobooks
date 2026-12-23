@@ -6170,7 +6170,7 @@
   <item>
     <title>Relationship to Client, Chapter 3: Supervisory Visit</title>
     <description>Book 18 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch03.mp3?v=26291db0" length="7821356" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch03.mp3?v=60ef6418" length="7801388" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b18-c03</guid>
     <pubDate>Fri, 24 Dec 2021 12:00:00 +0000</pubDate>
     <itunes:season>18</itunes:season>
@@ -6254,7 +6254,7 @@
   <item>
     <title>Relationship to Client, Chapter 10: Care Plan</title>
     <description>Book 18 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch10.mp3?v=e22623a9" length="8034668" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch10.mp3?v=201ff2f2" length="8017388" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b18-c10</guid>
     <pubDate>Fri, 31 Dec 2021 12:00:00 +0000</pubDate>
     <itunes:season>18</itunes:season>
@@ -6314,7 +6314,7 @@
   <item>
     <title>Relationship to Client, Chapter 15: Medication Reminder</title>
     <description>Book 18 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch15.mp3?v=37d62371" length="6859820" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch15.mp3?v=843dad9c" length="6849836" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b18-c15</guid>
     <pubDate>Wed, 05 Jan 2022 12:00:00 +0000</pubDate>
     <itunes:season>18</itunes:season>
@@ -6350,7 +6350,7 @@
   <item>
     <title>Relationship to Client, Chapter 18: Visit Note</title>
     <description>Book 18 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch18.mp3?v=cd4a69dc" length="6119276" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch18.mp3?v=29079f64" length="6118508" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b18-c18</guid>
     <pubDate>Sat, 08 Jan 2022 12:00:00 +0000</pubDate>
     <itunes:season>18</itunes:season>
@@ -6470,7 +6470,7 @@
   <item>
     <title>Relationship to Client, Chapter 28: Family Meeting</title>
     <description>Book 18 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
-    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch28.mp3?v=6d97f41c" length="6546860" type="audio/mpeg"/>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book18/ch28.mp3?v=e59975f5" length="6535148" type="audio/mpeg"/>
     <guid isPermaLink="false">harlow-b18-c28</guid>
     <pubDate>Tue, 18 Jan 2022 12:00:00 +0000</pubDate>
     <itunes:season>18</itunes:season>
@@ -6501,6 +6501,378 @@
     <itunes:episode>30</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book18/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 1: Hold the Line</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch01.mp3?v=a2764386" length="7503788" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c01</guid>
+    <pubDate>Mon, 31 Jan 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 2: Inquiry</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch02.mp3?v=865ab930" length="7976108" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c02</guid>
+    <pubDate>Tue, 01 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 3: Continuing Education</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch03.mp3?v=901e2f2f" length="8000684" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c03</guid>
+    <pubDate>Wed, 02 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 4: Walk Through</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch04.mp3?v=ae51d277" length="8184236" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c04</guid>
+    <pubDate>Thu, 03 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 5: Give It Till Monday</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch05.mp3?v=4defefde" length="7789292" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c05</guid>
+    <pubDate>Fri, 04 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 6: Nonverbal Signs</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch06.mp3?v=198a8f2c" length="7056812" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c06</guid>
+    <pubDate>Sat, 05 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 7: Who Has a Key</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch07.mp3?v=a83b85ae" length="7541612" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c07</guid>
+    <pubDate>Sun, 06 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 8: Equipment</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch08.mp3?v=3f565740" length="7127468" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c08</guid>
+    <pubDate>Mon, 07 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 9: Short Visit</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch09.mp3?v=3b877115" length="6565676" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c09</guid>
+    <pubDate>Tue, 08 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 10: No Activity</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch10.mp3?v=06d857e3" length="5317100" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c10</guid>
+    <pubDate>Wed, 09 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 11: Findings</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch11.mp3?v=b32dfd4d" length="6371756" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c11</guid>
+    <pubDate>Thu, 10 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 12: Pain Scale</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch12.mp3?v=416d5f2f" length="5664428" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c12</guid>
+    <pubDate>Fri, 11 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 13: White Shoes</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch13.mp3?v=29d51451" length="6524396" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c13</guid>
+    <pubDate>Sat, 12 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 14: Before Daylight</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch14.mp3?v=6e75c50a" length="4672748" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c14</guid>
+    <pubDate>Sun, 13 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 15: No One at the Gate</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch15.mp3?v=54f316bf" length="5599724" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c15</guid>
+    <pubDate>Mon, 14 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 16: Missed Call</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch16.mp3?v=b13fdde9" length="7383020" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c16</guid>
+    <pubDate>Tue, 15 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 17: Canvass</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch17.mp3?v=9ae1aac7" length="6182252" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c17</guid>
+    <pubDate>Wed, 16 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 18: Handwriting</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch18.mp3?v=b6be45f3" length="7042604" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c18</guid>
+    <pubDate>Thu, 17 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 19: Late Entry Error</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch19.mp3?v=7174dd85" length="7575020" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c19</guid>
+    <pubDate>Fri, 18 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 20: Adverse Event</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch20.mp3?v=6bf60564" length="7319084" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c20</guid>
+    <pubDate>Sat, 19 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 21: Turn the Page</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch21.mp3?v=38a4b2b1" length="6414380" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c21</guid>
+    <pubDate>Sun, 20 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 22: Monday</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch22.mp3?v=a5c85efa" length="6865388" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c22</guid>
+    <pubDate>Mon, 21 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 23: Back Step</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch23.mp3?v=bf07ce57" length="8109164" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c23</guid>
+    <pubDate>Tue, 22 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 24: Door Shut</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch24.mp3?v=156309a2" length="8079404" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c24</guid>
+    <pubDate>Wed, 23 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 25: Rounds</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch25.mp3?v=2d32197b" length="6629612" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c25</guid>
+    <pubDate>Thu, 24 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 26: Hour Meter</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch26.mp3?v=9500f277" length="7077356" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c26</guid>
+    <pubDate>Fri, 25 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 27: Proof of Service</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch27.mp3?v=8ff473b4" length="6889772" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c27</guid>
+    <pubDate>Sat, 26 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 28: What Are You Feeding Them</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch28.mp3?v=1ad5e6ab" length="5607980" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c28</guid>
+    <pubDate>Sun, 27 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 29: Scheduled</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch29.mp3?v=d064bcb3" length="6026924" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c29</guid>
+    <pubDate>Mon, 28 Feb 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 30: Unscheduled</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch30.mp3?v=ba20050d" length="7231532" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c30</guid>
+    <pubDate>Tue, 01 Mar 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
+    <itunes:duration>0:00:00</itunes:duration>
+  </item>
+  <item>
+    <title>Unscheduled Visit, Chapter 31: A Note</title>
+    <description>Book 19 of the Harlow Home Care Mysteries, by M. P. Asuncion. Read by Ambrose.</description>
+    <enclosure url="https://pub-972d56227f3c4c5c9119ed618a30dc51.r2.dev/book19/ch31.mp3?v=f776bd15" length="388652" type="audio/mpeg"/>
+    <guid isPermaLink="false">harlow-b19-c31</guid>
+    <pubDate>Wed, 02 Mar 2022 12:00:00 +0000</pubDate>
+    <itunes:season>19</itunes:season>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://raw.githubusercontent.com/mpah21976/harlow-audiobooks/main/audio/book19/cover.jpg"/>
     <itunes:duration>0:00:00</itunes:duration>
   </item>
   <item>
